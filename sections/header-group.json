@@ -17,7 +17,7 @@
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
-            "text": "Fri frakt - Trygg svensk support!",
+            "text": "Black Week Erbjudande - 100 kr rabatt",
             "link": "#buy_now_section"
           }
         }
@@ -25,7 +25,6 @@
       "block_order": [
         "announcement-bar-0"
       ],
-      "disabled": true,
       "custom_css": [],
       "settings": {
         "auto_rotate": true,
