@@ -16,6 +16,7 @@
       "blocks": {
         "announcement-bar-0": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "Black Week Erbjudande - 100 kr rabatt",
             "link": "#buy_now_section"
