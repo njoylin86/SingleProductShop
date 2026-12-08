@@ -17,6 +17,51 @@
       "disabled": false,
       "settings": {},
       "blocks": {}
+    },
+    "aurora_hero_fnFAzR": {
+      "settings": {
+        "background_image": "shopify://shop_images/enkeltid-digitalt-ur-udendoers.jpg",
+        "background_image_mobile": "shopify://shop_images/enkeltid-digitalt-ur-kommode.jpg"
+      },
+      "blocks": {}
+    },
+    "aurora_highlighted_features_B3irQa": {
+      "settings": {
+        "main_feature_image": "shopify://shop_images/enkeltid-digitalt-ur-hvidt-bord.jpg"
+      },
+      "blocks": {
+        "feature_f7p8AT": {
+          "settings": {
+            "feature_image": "shopify://shop_images/enkeltid-digitalt-ur-lysstyrke.jpg"
+          }
+        },
+        "feature_Q8VH8W": {
+          "settings": {
+            "feature_image": "shopify://shop_images/enkeltid-digitalt-ur-stoerrelse.jpg"
+          }
+        }
+      }
+    },
+    "image_with_text_hpz36h": {
+      "settings": {
+        "image": "shopify://shop_images/enkeltid-digitalt-ur-urskive-boeger.jpg"
+      },
+      "blocks": {}
+    },
+    "multicolumn_REPkYN": {
+      "settings": {},
+      "blocks": {
+        "column_cCaeMr": {
+          "settings": {
+            "image": "shopify://shop_images/enkeltid-digitalt-ur-urskive.jpg"
+          }
+        },
+        "column_JJJD4r": {
+          "settings": {
+            "image": "shopify://shop_images/enkeltid-digitalt-ur.jpg"
+          }
+        }
+      }
     }
   }
 }
