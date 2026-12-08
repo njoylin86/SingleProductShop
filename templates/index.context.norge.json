@@ -15,31 +15,31 @@
   "sections": {
     "aurora_hero_fnFAzR": {
       "settings": {
-        "background_image": "shopify://shop_images/enkeltid-digital-klokke-utendors.jpg",
-        "background_image_mobile": "shopify://shop_images/enkeltid-digital-klokke-kommode.jpg"
+        "background_image": "shopify://shop_images/enkeltid-digital-klokke-utendors_d0f66aea-00a0-4816-b877-607bb0e2f62b.jpg",
+        "background_image_mobile": "shopify://shop_images/enkeltid-digital-klokke-kommode_646ab396-f314-4e54-ae55-e0daf2f9cd02.jpg"
       },
       "blocks": {}
     },
     "aurora_highlighted_features_B3irQa": {
       "settings": {
-        "main_feature_image": "shopify://shop_images/enkeltid-digital-klokke-hvitt-bord.jpg"
+        "main_feature_image": "shopify://shop_images/enkeltid-digital-klokke-hvitt-bord_646b3a36-37df-4dd4-80c8-2c92df1ba1d2.jpg"
       },
       "blocks": {
         "feature_Q8VH8W": {
           "settings": {
-            "feature_image": "shopify://shop_images/enkeltid-digital-klokke-storrelse.jpg"
+            "feature_image": "shopify://shop_images/enkeltid-digital-klokke-storrelse_811db8ab-45a1-4904-80bc-d73f78008fbc.jpg"
           }
         },
         "feature_f7p8AT": {
           "settings": {
-            "feature_image": "shopify://shop_images/enkeltid-digital-klokke-lysstyrke.jpg"
+            "feature_image": "shopify://shop_images/enkeltid-digital-klokke-lysstyrke_20214685-074c-4894-9c4c-fd38b0e65e8f.jpg"
           }
         }
       }
     },
     "image_with_text_hpz36h": {
       "settings": {
-        "image": "shopify://shop_images/enkeltid-digital-klokke-urskive-boker.jpg"
+        "image": "shopify://shop_images/enkeltid-digital-klokke-urskive-boker_c9523256-a64e-40d7-b416-639ae23fe427.jpg"
       },
       "blocks": {}
     },
@@ -48,12 +48,12 @@
       "blocks": {
         "column_cCaeMr": {
           "settings": {
-            "image": "shopify://shop_images/enkeltid-digital-klokke-urskive.jpg"
+            "image": "shopify://shop_images/enkeltid-digital-klokke-urskive_03ee7050-a200-408a-8a51-3154f6630b87.jpg"
           }
         },
         "column_JJJD4r": {
           "settings": {
-            "image": "shopify://shop_images/enkeltid-digital-klokke.jpg"
+            "image": "shopify://shop_images/enkeltid-digital-klokke_4f39e926-cee9-4e7d-83b7-16a1173607c7.jpg"
           }
         }
       }
