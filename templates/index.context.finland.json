@@ -12,5 +12,36 @@
     "market": "finland"
   },
   "parent": "index.json",
-  "sections": {}
+  "sections": {
+    "aurora_hero_fnFAzR": {
+      "settings": {
+        "background_image": "shopify://shop_images/11047.jpg",
+        "background_image_mobile": "shopify://shop_images/11049.jpg"
+      },
+      "blocks": {}
+    },
+    "aurora_highlighted_features_B3irQa": {
+      "settings": {
+        "main_feature_image": "shopify://shop_images/11048.jpg"
+      },
+      "blocks": {
+        "feature_Q8VH8W": {
+          "settings": {
+            "feature_image": "shopify://shop_images/11052.jpg"
+          }
+        },
+        "feature_f7p8AT": {
+          "settings": {
+            "feature_image": "shopify://shop_images/11053.jpg"
+          }
+        }
+      }
+    },
+    "image_with_text_hpz36h": {
+      "settings": {
+        "image": "shopify://shop_images/11050.jpg"
+      },
+      "blocks": {}
+    }
+  }
 }

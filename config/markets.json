@@ -11,6 +11,15 @@
   "markets": {
     "danmark": {
       "parent": "@default"
+    },
+    "se": {
+      "parent": "@default"
+    },
+    "finland": {
+      "parent": "@default"
+    },
+    "norge": {
+      "parent": "@default"
     }
   }
 }
